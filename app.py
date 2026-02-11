@@ -63,7 +63,7 @@ results = []
 
 if mode == "Username + Platforms":
 
-    username = st.text_input("Enter Username")
+    username = st.text_input("Enter Username (ex: pudgypenguins)")
 
     selected_platforms = st.multiselect(
         "Select Platforms",
