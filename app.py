@@ -20,6 +20,8 @@ DEFAULT_PLATFORMS = {
     "X": "https://twitter.com/{}",
     "YouTube": "https://www.youtube.com/@{}",
     "Facebook": "https://www.facebook.com/{}",
+    "GIPHY": "https://www.giphy.com/{}",
+    "Tenor": "https://www.tenor.com/official/{}",
     "Snapchat": "https://www.snapchat.com/add/{}"
 }
 
@@ -50,7 +52,7 @@ def extract_username_from_url(url):
 # ---------- UI ----------
 
 st.title("🔎 Social Media Handle Checker Pro")
-st.markdown("Premium Internal Tool")
+# st.markdown("Premium Internal Tool")
 
 mode = st.radio("Choose Input Mode", ["Username + Platforms", "Paste Full URL"])
 
@@ -119,3 +121,12 @@ if st.button("Add Platform"):
     if new_platform and new_pattern:
         DEFAULT_PLATFORMS[new_platform] = new_pattern
         st.success(f"{new_platform} added successfully!")
+
+
+# ------------------------------------------------------------
+# Footer
+# ------------------------------------------------------------
+st.markdown("---")
+st.markdown("**✶ Built like a weapon, use like a tool. ✶**")
+st.text("- by Ex-Code Warrior Ⓜ")
+st.markdown("---")
