@@ -20,8 +20,11 @@ DEFAULT_PLATFORMS = {
     "X": "https://twitter.com/{}",
     "YouTube": "https://www.youtube.com/@{}",
     "Facebook": "https://www.facebook.com/{}",
+    "Pinterest": "https://www.pinterest.com/{}",
     "GIPHY": "https://www.giphy.com/{}",
     "Tenor": "https://www.tenor.com/official/{}",
+    "Threads": "https://www.threads.net/@{}",
+    "Telegram": "https://t.me/{}",
     "Snapchat": "https://www.snapchat.com/add/{}"
 }
 
@@ -109,23 +112,26 @@ elif mode == "Paste Full URL":
 
             st.dataframe(df, use_container_width=True)
 
-# ---------- Custom Platform Section ----------
-
-st.markdown("---")
-st.subheader("➕ Add Custom Platform")
-
-new_platform = st.text_input("Platform Name")
-new_pattern = st.text_input("URL Pattern (use {} for username)")
-
-if st.button("Add Platform"):
-    if new_platform and new_pattern:
-        DEFAULT_PLATFORMS[new_platform] = new_pattern
-        st.success(f"{new_platform} added successfully!")
-
+# # ---------- Custom Platform Section ----------
+#
+# st.markdown("---")
+# st.subheader("➕ Add Custom Platform")
+#
+# new_platform = st.text_input("Platform Name")
+# new_pattern = st.text_input("URL Pattern (use {} for username)")
+#
+# if st.button("Add Platform"):
+#     if new_platform and new_pattern:
+#         DEFAULT_PLATFORMS[new_platform] = new_pattern
+#         st.success(f"{new_platform} added successfully!")
+#
 
 # ------------------------------------------------------------
 # Footer
 # ------------------------------------------------------------
+st.text("")
+st.text("")
+st.text("")
 st.markdown("---")
 st.markdown("**✶ Built like a weapon, use like a tool. ✶**")
 st.text("- by Ex-Code Warrior Ⓜ")
